@@ -1,0 +1,32 @@
+[
+  {
+    "name": "__Secure-BUCKET",
+    "value": "CLMH",
+    "domain": ".google.com",
+    "path": "/",
+    "expires": 1786341361.962564,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AEC",
+    "value": "AaJma5uRb0CAXQS9AsPNbHa9t7ys7ZeICIXxZn06ae0xNuz3KnQwnuolIek",
+    "domain": ".google.com",
+    "path": "/",
+    "expires": 1786341373.801257,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "NID",
+    "value": "528=IASN4IrCUg4AJVwINbiT99CEXEg15Zd_6eixVv2hPn3osbM5eAhAHx-ESt1h-kOirif0aANDH2DVt8vOARMN34_QcFqhaylYvF999cZrUNOGJuPjKWX73QpSy57dv7JiySCxG0bZS-QGo1LQx-Jhax6d4D1bka3vqpJhtf8muGqFwSo3hGmDZ1WMCz2t8e4tY70Ms2TAgvNiKSU-rqS6-axQmw8WkkLSVw",
+    "domain": ".google.com",
+    "path": "/",
+    "expires": 1786600561.651556,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]
